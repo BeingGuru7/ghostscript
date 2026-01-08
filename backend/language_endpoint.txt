@@ -1,0 +1,15 @@
+@app.route('/api/languages', methods=['GET'])
+def get_supported_languages():
+    """Get list of supported programming languages"""
+    return jsonify({
+        'languages': [
+            {'code': 'python', 'name': 'Python', 'icon': '🐍'},
+            {'code': 'java', 'name': 'Java', 'icon': '☕'},
+            {'code': 'javascript', 'name': 'JavaScript', 'icon': '📜'},
+            {'code': 'cpp', 'name': 'C++', 'icon': '⚡'},
+            {'code': 'csharp', 'name': 'C#', 'icon': '#️⃣'},
+            {'code': 'go', 'name': 'Go', 'icon': '🐹'},
+            {'code': 'ruby', 'name': 'Ruby', 'icon': '💎'},
+            {'code': 'php', 'name': 'PHP', 'icon': '🐘'}
+        ]
+    }), 200
